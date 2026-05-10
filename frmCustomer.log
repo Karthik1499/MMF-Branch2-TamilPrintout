@@ -1,0 +1,24 @@
+Line 62: Class MSComctlLib.ListView of control lvCustomerDets was not a loaded control class.
+Line 68: The property name _ExtentX in lvCustomerDets is invalid.
+Line 69: The property name _ExtentY in lvCustomerDets is invalid.
+Line 70: The property name View in lvCustomerDets is invalid.
+Line 71: The property name LabelEdit in lvCustomerDets is invalid.
+Line 72: The property name LabelWrap in lvCustomerDets is invalid.
+Line 73: The property name HideSelection in lvCustomerDets is invalid.
+Line 74: The property name AllowReorder in lvCustomerDets is invalid.
+Line 75: The property name FullRowSelect in lvCustomerDets is invalid.
+Line 76: The property name _Version in lvCustomerDets is invalid.
+Line 81: The property name NumItems in lvCustomerDets is invalid.
+Line 85: The property name ColumnHeader(1) in lvCustomerDets is invalid.
+Line 90: The property name ColumnHeader(2) in lvCustomerDets is invalid.
+Line 95: The property name ColumnHeader(3) in lvCustomerDets is invalid.
+Line 100: The property name ColumnHeader(4) in lvCustomerDets is invalid.
+Line 105: The property name ColumnHeader(5) in lvCustomerDets is invalid.
+Line 110: The property name ColumnHeader(6) in lvCustomerDets is invalid.
+Line 115: The property name ColumnHeader(7) in lvCustomerDets is invalid.
+Line 120: The property name ColumnHeader(8) in lvCustomerDets is invalid.
+Line 125: The property name ColumnHeader(9) in lvCustomerDets is invalid.
+Line 130: The property name ColumnHeader(10) in lvCustomerDets is invalid.
+Line 135: The property name ColumnHeader(11) in lvCustomerDets is invalid.
+Line 140: The property name ColumnHeader(12) in lvCustomerDets is invalid.
+Line 145: The property name ColumnHeader(13) in lvCustomerDets is invalid.
